@@ -97,6 +97,8 @@ Use synthetic data in a dedicated test workspace when evaluating a connector. Au
 
 ## Registry and repository contents
 
-The remote server metadata is published as [io.github.incwo/bruno 1.14.0 in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.incwo%2Fbruno/versions/1.14.0). Registry metadata, client directory review and software deployment are distinct states. The OpenAI and Claude directory submissions are both In review under publisher incwo. No directory approval is claimed by this repository.
+The remote server metadata is published as [io.github.incwo/bruno 1.14.0 in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.incwo%2Fbruno/versions/1.14.0). Bruno is also indexed in the [Glama MCP connector directory](https://glama.ai/mcp/connectors/io.github.incwo/bruno). Glama's listing and health checks are separate: on 29 November 2026 its health checks are failing, while public OAuth discovery responds successfully and anonymous MCP access correctly requires authorization. An authenticated Glama health check has not been verified.
+
+Registry metadata, client directory review and software deployment are distinct states. On 29 November 2026 the OpenAI submission (1.14.0) and Claude directory submission are both In review under publisher incwo. No directory approval is claimed by this repository.
 
 This repository contains connection documentation and public server metadata. The Bruno service is operated by incwo; service use is subject to the terms linked above.
