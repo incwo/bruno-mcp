@@ -4,6 +4,10 @@ Public connection guide and server metadata for the remote Bruno MCP connector.
 
 Bruno connects an existing Bruno account to an MCP client so you can work with your authorized companies, colleagues, agents, conversations, missions and files. Availability depends on your account, current permissions, credits and connected services.
 
+## Install in ChatGPT
+
+[Install bruno in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af9dc91fc1c81918ee0c618bb3dff0e). Version 1.14.0 was approved and published on 30 November 2026. Open the listing and choose **Install plugin**, then connect your existing Bruno account when prompted.
+
 ## Connection
 
 Add a remote MCP connector in your client with this server URL:
@@ -52,7 +56,7 @@ The restricted profile used by the OpenAI submission has a separate resource URL
 https://bruno.incwo.com/api/platform/v1/mcp/openai
 ```
 
-Use this profile with an existing Bruno account. It excludes account registration, credential entry, subscription offers, checkout and transactional billing-portal links. It exposes a closed catalogue of 37 individually declared tools and 18 OAuth scopes. Generic native catalogue discovery and execution are excluded, including when an older grant contains broader scopes. The public profile is deployed; Bruno 1.14.0 has been submitted to OpenAI and its current status is In review. Directory review is pending.
+Use this profile with an existing Bruno account. It excludes account registration, credential entry, subscription offers, checkout and transactional billing-portal links. It exposes a closed catalogue of 37 individually declared tools and 18 OAuth scopes. Generic native catalogue discovery and execution are excluded, including when an older grant contains broader scopes. The public profile is deployed. Bruno 1.14.0 was approved and published in ChatGPT on 30 November 2026: [open the public ChatGPT listing](https://chatgpt.com/plugins/plugin_asdk_app_6af9dc91fc1c81918ee0c618bb3dff0e).
 
 The general profile includes additional account and subscription capabilities. Hosted payment links do not directly charge a card or activate an unpaid subscription; payment remains on the payment provider's page.
 
@@ -97,8 +101,8 @@ Use synthetic data in a dedicated test workspace when evaluating a connector. Au
 
 ## Registry and repository contents
 
-The remote server metadata is published as [io.github.incwo/bruno 1.14.0 in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.incwo%2Fbruno/versions/1.14.0). Bruno is also indexed in the [Glama MCP connector directory](https://glama.ai/mcp/connectors/io.github.incwo/bruno). Glama's listing and health checks are separate: on 29 November 2026 its health checks are failing, while public OAuth discovery responds successfully and anonymous MCP access correctly requires authorization. An authenticated Glama health check has not been verified.
+The remote server metadata is published as [io.github.incwo/bruno 1.14.0 in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.incwo%2Fbruno/versions/1.14.0). Bruno is also indexed in the [Glama MCP connector directory](https://glama.ai/mcp/connectors/io.github.incwo/bruno). On 30 November 2026, an authenticated Glama connection check succeeded and the public listing displayed **Healthy**. Its dedicated test account is a member of a fictional review workspace; the health-check grant is limited to identity and workspace-list read scopes.
 
-Registry metadata, client directory review and software deployment are distinct states. On 29 November 2026 the OpenAI submission (1.14.0) and Claude directory submission are both In review under publisher incwo. No directory approval is claimed by this repository.
+Registry metadata, client directory review and software deployment are distinct states. As checked on 30 November 2026, bruno 1.14.0 is published in ChatGPT under publisher incwo. The Claude directory submission remains **In review**, with no requested action displayed. A Mistral catalogue listing is not confirmed.
 
 This repository contains connection documentation and public server metadata. The Bruno service is operated by incwo; service use is subject to the terms linked above.
